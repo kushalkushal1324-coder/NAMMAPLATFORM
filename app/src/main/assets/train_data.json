@@ -1,0 +1,29 @@
+[
+  {
+    "id": "16201",
+    "name": "Siddhaganga Exp",
+    "nameKn": "ಸಿದ್ದಗಂಗಾ ಎಕ್ಸ್ ಪ್ರೆಸ್",
+    "time": "10:30 AM",
+    "platform": "1",
+    "coaches": ["ENG", "GEN", "GEN", "S1", "S2", "S3", "S4", "S5", "B1", "A1"],
+    "station": "Tumakuru"
+  },
+  {
+    "id": "16589",
+    "name": "Rani Chennamma",
+    "nameKn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ",
+    "time": "11:15 AM",
+    "platform": "2",
+    "coaches": ["ENG", "GEN", "S1", "S2", "S3", "S4", "B1", "B2", "GEN"],
+    "station": "Tumakuru"
+  },
+  {
+    "id": "16535",
+    "name": "Gol Gumbaz Exp",
+    "nameKn": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್ ಪ್ರೆಸ್",
+    "time": "12:45 PM",
+    "platform": "1",
+    "coaches": ["ENG", "LADIES", "GEN", "S1", "S2", "S3", "B1", "A1", "GEN"],
+    "station": "Tumakuru"
+  }
+]
