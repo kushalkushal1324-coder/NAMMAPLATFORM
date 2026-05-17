@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Namma-Platform: Rural Station Guide 🚉
 
 **Namma-Platform** is a "Local Station Guide" designed as a simplified, Kannada-first railway assistant for small stations. It aims to make public transport user-friendly for rural populations, ensuring non-English speakers can navigate the Indian Railways with confidence.
@@ -34,3 +35,7 @@ In many small stations, announcements are often inaudible or limited to English/
 
 ---
 Developed with ❤️ for the rural population of Karnataka.
+=======
+# NAMMAPLATFORM
+A smart platform designed to connect users with seamless digital services and modern solutions.
+>>>>>>> 6fc872230ccc1425c6cea4c4223acc6cb9f0c9b4
